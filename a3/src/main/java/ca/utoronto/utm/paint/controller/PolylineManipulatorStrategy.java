@@ -9,16 +9,19 @@ public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
 
    PolylineManipulatorStrategy(PaintModel paintModel) {super(paintModel);}
 
-    private SquiggleCommand squiggleCommand;
+    private SquiggleCommand squiggleCommand = new SquiggleCommand();
 
    @Override
     public void mouseClicked(MouseEvent e) {
        this.squiggleCommand.add(new Point((int)e.getX(), (int)e.getY()));
     }
 
+    public void mouseMoved(MouseEvent e) {
+       this.squiggleCommand.add(new Point((int)e.getX(), (int)e.getY()));
+    }
+
     @Override
     public void mousePressed(MouseEvent e) {
-        this.squiggleCommand = new SquiggleCommand();
         this.addCommand(squiggleCommand);
         this.mouseClicked(e);
     }
