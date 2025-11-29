@@ -1,12 +1,9 @@
 package ca.utoronto.utm.paint.controller;
 import ca.utoronto.utm.paint.model.PaintModel;
 import ca.utoronto.utm.paint.model.Point;
-import ca.utoronto.utm.paint.model.PolylineCommand;
 import ca.utoronto.utm.paint.model.SquiggleCommand;
 import javafx.scene.input.MouseButton;
 import javafx.scene.input.MouseEvent;
-
-import java.util.ArrayList;
 
 public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
 
