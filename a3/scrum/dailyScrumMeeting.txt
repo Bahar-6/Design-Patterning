@@ -28,23 +28,24 @@ Nov 21, 2024
 
 Nov 22, 2024
 	Yesterday :Worked on the second part of the lab, strategy design pattern.
-	Today     :Completed the strategy design pattern for the lab.
-	Obstacles :Same difficulties as the previous day.
+	Today     :Completed the observer, observable design pattern part of lab.
+	Obstacles :Was extremely confused since none fit the extends and implements
+               	concretely.
 	
 Nov 23, 2024
-	Yesterday :Completed the strategy design pattern for the lab.
-	Today     :Completed the lab, the observer, observable design pattern.
-	Obstacles :
+	Yesterday :Completed the observer, observable design pattern part of lab.
+	Today     :Completed the command design pattern part of the lab.
+	Obstacles :Had trouble understanding invoker and receiver.
 
 Nov 24, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Completed the command design pattern part of the lab.
+	Today     :Had issues with cloning repository on personal desktop, resolved issue.
+	Obstacles :Everything in java came as a java CUP.
 
 Nov 25, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Had issues with cloning repository on personal desktop, resolved issue.
+	Today     :Reviewed more of the assignment code.
+	Obstacles :Kind of overwhelming.
 
 Nov 26, 2024
 	Yesterday :

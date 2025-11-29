@@ -6,7 +6,7 @@ TYPE     : BUG 3.0 : UTORID : STATUS : Complete
 NAME     : Configure and use system
 OWNER    : hakimpo8
 PRIORITY : (1,2,3)
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  5min
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  5 min
 ISSUE    : 
 - demonstrates that they can run Paint on their dev platform
 --------------------------------------------------------------------------
