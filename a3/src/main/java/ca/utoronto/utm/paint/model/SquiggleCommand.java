@@ -7,11 +7,16 @@ public class SquiggleCommand extends PaintCommand {
 	
 	public void add(Point p){ 
 		this.points.add(p);
-        System.out.println("point added");
 		this.setChanged();
 		this.notifyObservers();
 	}
 	public ArrayList<Point> getPoints(){ return this.points; }
+
+    public void clear(){
+        this.points.clear();
+        this.setChanged();
+        this.notifyObservers();
+    }
 	
 	
 	@Override
