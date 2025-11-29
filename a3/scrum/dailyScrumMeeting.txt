@@ -2,38 +2,38 @@
 # Group Member: FILL THIS IN
 
 Nov 17, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :There was no previous day reported.
+	Today     :Did not work on assignment.
+	Obstacles :Nothing to report.
 
 Nov 18, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Did not work on assignment.
+	Today     :Review the code.
+	Obstacles :Difficulty understanding it.
 
 Nov 19, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Review the code.
+	Today     :Began the lab regarding assignment 3.
+	Obstacles :Needed to relearn design patterns.
 
 Nov 20, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Began the lab regarding assignment 3.
+	Today     :Completed the first part of the lab, factory design pattern.
+	Obstacles :Could not tell which was the client.
 
 Nov 21, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Completed the first part of the lab, factory design pattern.
+	Today     :Worked on the second part of the lab, strategy design pattern.
+	Obstacles :Had plenty of difficulty trying to understand the implementation.
 
 Nov 22, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Worked on the second part of the lab, strategy design pattern.
+	Today     :Completed the strategy design pattern for the lab.
+	Obstacles :Same difficulties as the previous day.
 	
 Nov 23, 2024
-	Yesterday :
-	Today     :
+	Yesterday :Completed the strategy design pattern for the lab.
+	Today     :Completed the lab, the observer, observable design pattern.
 	Obstacles :
 
 Nov 24, 2024
