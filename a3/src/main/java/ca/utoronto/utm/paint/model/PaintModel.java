@@ -36,9 +36,43 @@ public class PaintModel extends Observable implements Observer {
      * @return the PaintFileFormat String for this model
      */
     public String getPaintFileString(){
-        //TODO FIX THIS!!
         String s = "";
         s+="Paint Save File Version 1.0\n";
+        for(PaintCommand command: this.commands){
+            if (command instanceof CircleCommand){
+                s+="Circle\n";
+                s+=command.toString();
+                s+="\tcenter:" + ((CircleCommand) command).getCentre() +"\n";
+                s+="\tradius:" + ((CircleCommand) command).getRadius() +"\n";
+                s+="End Circle\n";
+            }
+            else if (command instanceof PolylineCommand){
+                s+="Polyline\n";
+                s+=command.toString();
+                s+="\tpoints";
+                for (Point point:((PolylineCommand) command).getPoints()){
+                    s+="\t\tpoint:" + point +"\n";
+                }
+                s+="\tend points\n";
+                s+="End Polyline\n";
+            }
+            else if (command instanceof RectangleCommand){
+                s+="Rectangle\n";
+                s+=command.toString();
+                s+="\tp1" + ((RectangleCommand) command).getP1() + "\n";
+                s+="\tp2" + ((RectangleCommand) command).getP2() + "\n";
+                s+="End Rectangle\n";
+            }
+            else{
+                s+="Squiggle\n";
+                s+=command.toString();
+                s+="\tpoints\n";
+                for (Point point:((SquiggleCommand)command).getPoints()){
+                    s+="\t\tpoint:" + point +"\n";}
+                s+="\tend points\n";
+                s+="End Squiggle\n";
+            }
+        }
         s+="End Paint Save File";
         return s;
     }
