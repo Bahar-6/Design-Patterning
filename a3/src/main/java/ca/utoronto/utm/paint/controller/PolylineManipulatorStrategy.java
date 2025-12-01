@@ -1,36 +1,36 @@
 package ca.utoronto.utm.paint.controller;
 import ca.utoronto.utm.paint.model.PaintModel;
 import ca.utoronto.utm.paint.model.Point;
-import ca.utoronto.utm.paint.model.SquiggleCommand;
+import ca.utoronto.utm.paint.model.PolylineCommand;
 import javafx.scene.input.MouseButton;
 import javafx.scene.input.MouseEvent;
 
 public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
 
-    private SquiggleCommand squiggleCommand;
-    private SquiggleCommand track;
+    private PolylineCommand polylineCommand;
+    private PolylineCommand track;
 
     PolylineManipulatorStrategy(PaintModel paintModel) {super(paintModel);
 
-    this.squiggleCommand = new SquiggleCommand();
+    this.polylineCommand = new PolylineCommand();
 
-   this.addCommand(squiggleCommand);}
+   this.addCommand(polylineCommand);}
 
    @Override
     public void mouseClicked(MouseEvent e) {
         if (e.getButton() == MouseButton.PRIMARY){
-       this.squiggleCommand.add(new Point((int)e.getX(), (int)e.getY()));
+       this.polylineCommand.add(new Point((int)e.getX(), (int)e.getY()));
     }
-        else {this.squiggleCommand = new SquiggleCommand();
-        this.addCommand(squiggleCommand);}
-    this.track = new SquiggleCommand();
+        else {this.polylineCommand = new PolylineCommand();
+        this.addCommand(polylineCommand);}
+    this.track = new PolylineCommand();
     }
 
     @Override
     public void mouseMoved(MouseEvent e) {
-        if (this.squiggleCommand.getPoints().size() > 0) {
+        if (this.polylineCommand.getPoints().size() > 0) {
             this.track.clear();
-            this.track.add(this.squiggleCommand.getPoints().getLast());
+            this.track.add(this.polylineCommand.getPoints().getLast());
         this.track.add(new Point((int)e.getX(), (int)e.getY()));
         this.addCommand(track);
         }

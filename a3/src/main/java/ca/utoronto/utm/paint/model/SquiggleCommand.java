@@ -12,13 +12,6 @@ public class SquiggleCommand extends PaintCommand {
 	}
 	public ArrayList<Point> getPoints(){ return this.points; }
 
-    public void clear(){
-        this.points.clear();
-        this.setChanged();
-        this.notifyObservers();
-    }
-	
-	
 	@Override
 	public void execute(GraphicsContext g) {
 		ArrayList<Point> points = this.getPoints();
