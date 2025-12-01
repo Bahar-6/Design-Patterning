@@ -29,11 +29,11 @@ See squiggle for example. There is no mouse drag for polyline.
 
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG3.6 : UTORID :hakimpo8 STATUS : InProgress
+TYPE     : BUG3.6 : UTORID :hakimpo8 STATUS : Complete
 NAME     : PolylineCommand Added
 OWNER    : hakimpo8
 PRIORITY : 1
-ESTIMATE : 1 hour    ACTUAL :
+ESTIMATE : 1 hour    ACTUAL : 4 hour
 AS A     : Developer
 ISSUE    : Makes it much easier to complete US3.2, since
 it provides a way to differentiate between Polylines and squiggles.
@@ -46,9 +46,9 @@ before this bug.
 
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY 3.2 : UTORID : STATUS : InProgress
+TYPE     : USER STORY 3.2 : UTORID :hakimpo8 STATUS : InProgress
 NAME     : Save
-OWNER    :
+OWNER    : hakimpo8
 PRIORITY : 1
 ESTIMATE : 1 day    ACTUAL :
 AS A     : user
