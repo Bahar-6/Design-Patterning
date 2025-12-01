@@ -29,6 +29,23 @@ See squiggle for example. There is no mouse drag for polyline.
 
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
+TYPE     : BUG3.6 : UTORID :hakimpo8 STATUS : InProgress
+NAME     : PolylineCommand Added
+OWNER    : hakimpo8
+PRIORITY : 1
+ESTIMATE : 1 hour    ACTUAL :
+AS A     : Developer
+ISSUE    : Makes it much easier to complete US3.2, since
+it provides a way to differentiate between Polylines and squiggles.
+This is because PolylineManipulatorStrategy and SquiggleManipulatorStrategy
+both create instances of SquiggleCommand.
+
+
+IMPL DTL : Polyline creation was fully implemented without PolylineCommand
+before this bug.
+
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
 TYPE     : USER STORY 3.2 : UTORID : STATUS : InProgress
 NAME     : Save
 OWNER    :
