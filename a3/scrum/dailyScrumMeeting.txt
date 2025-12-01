@@ -48,19 +48,20 @@ Nov 25, 2024
 	Obstacles :Kind of overwhelming.
 
 Nov 26, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Reviewed more of the assignment code.
+	Today     :Began looking at the code again.
+	Obstacles :Forgot a lot of what I reviewed.
 	
 Nov 27, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Began looking at the code again.
+	Today     :Started polyline.
+	Obstacles :Had trouble making it paint.
 	
 Nov 28, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Started polyline.
+	Today     :Completed polyline.
+	Obstacles :When creating polyline, I found it hard to delete
+	previous lines tracking the mouse.
 	
 Nov 29, 2024
 	Yesterday :
