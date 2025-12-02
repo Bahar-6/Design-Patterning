@@ -64,9 +64,10 @@ Nov 28, 2024
 	previous lines tracking the mouse.
 	
 Nov 29, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Completed polyline.
+	Today     :Completed US3.2.
+	Obstacles :Realized polyline was not suite for saving
+	with the text file format provided so it had to be remade.
 
 Nov 30, 2024
 	Yesterday :
