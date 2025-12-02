@@ -46,11 +46,11 @@ before this bug.
 
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY 3.2 : UTORID :hakimpo8 STATUS : InProgress
+TYPE     : USER STORY 3.2 : UTORID :hakimpo8 STATUS : Complete
 NAME     : Save
 OWNER    : hakimpo8
 PRIORITY : 1
-ESTIMATE : 1 day    ACTUAL :
+ESTIMATE : 1 day    ACTUAL : 1 day
 AS A     : user
 ISSUE    : a user interface that allows me to specify where to save the
 Paint, then saves all Paint commands to a file.
