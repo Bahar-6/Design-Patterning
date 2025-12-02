@@ -63,11 +63,11 @@ You can find the format of the save file in the
 project under paintSaveFileFormat.txt.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY 3.3 : UTORID : STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
+TYPE     : USER STORY 3.3 : UTORID :hakimpo8 STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
 NAME     : Load
-OWNER    :
+OWNER    : hakimpo8
 PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  
+ESTIMATE : 1 day    ACTUAL :
 AS A     : user
 ISSUE    : the ability to open previously saved Paint programs. A file dialog
 should appear, allowing me to choose the file to load. If the file is not in
@@ -83,6 +83,15 @@ The result of the execution of the load method should modify
 the given PaintModel. Some ShapeCommands will require careful parsing. 
 For example, you will have to walk
 through a squiggle to properly parse it using Patterns and groups.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG 3.7: UTORID :hakimpo8 STATUS : Complete
+NAME     : Saves Empty File
+OWNER    : hakimpo8
+PRIORITY : 3
+ESTIMATE : 1 hour    ACTUAL : 1 hour
+AS A     :
+ISSUE    :The saved files would save empty text files with nothing written in them.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
 TYPE     : BUG 3.4: UTORID : STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)

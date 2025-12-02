@@ -16,9 +16,10 @@ public class PaintFileSaver {
         try {
             String s = model.getPaintFileString();
             FileWriter stradd = new FileWriter(file);
+
             stradd.write(s);
             System.out.println(s);
-
+            stradd.close();
         } catch (IOException e) {
             retVal = false;
             e.printStackTrace();
