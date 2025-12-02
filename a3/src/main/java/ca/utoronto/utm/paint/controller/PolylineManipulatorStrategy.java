@@ -13,8 +13,9 @@ public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
     PolylineManipulatorStrategy(PaintModel paintModel) {super(paintModel);
 
     this.polylineCommand = new PolylineCommand();
-
-   this.addCommand(polylineCommand);}
+   this.addCommand(polylineCommand);
+    this.track= new PolylineCommand();
+    this.addCommand(this.track);}
 
    @Override
     public void mouseClicked(MouseEvent e) {
@@ -23,7 +24,6 @@ public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
     }
         else {this.polylineCommand = new PolylineCommand();
         this.addCommand(polylineCommand);}
-    this.track = new PolylineCommand();
     }
 
     @Override
@@ -32,7 +32,6 @@ public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
             this.track.clear();
             this.track.add(this.polylineCommand.getPoints().getLast());
         this.track.add(new Point((int)e.getX(), (int)e.getY()));
-        this.addCommand(track);
         }
 
 

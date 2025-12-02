@@ -1,9 +1,7 @@
 package ca.utoronto.utm.paint.persistence;
 import ca.utoronto.utm.paint.model.PaintModel;
 
-import java.io.File;
-import java.io.FileNotFoundException;
-import java.io.PrintWriter;
+import java.io.*;
 
 public class PaintFileSaver {
     /**
@@ -15,19 +13,17 @@ public class PaintFileSaver {
      */
     public static boolean save(PaintModel model, File file) {
         boolean retVal = true;
-        // TODO: Complete this
-        /**
         try {
-
-
             String s = model.getPaintFileString();
-            // then write it to the file
+            FileWriter stradd = new FileWriter(file);
+            stradd.write(s);
+            System.out.println(s);
 
-        } catch (FileNotFoundException e) {
+        } catch (IOException e) {
             retVal = false;
             e.printStackTrace();
+            System.out.println("ERROR");
         }
-         **/
         return retVal;
     }
 }

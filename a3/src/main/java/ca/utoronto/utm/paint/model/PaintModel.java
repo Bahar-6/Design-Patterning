@@ -42,16 +42,17 @@ public class PaintModel extends Observable implements Observer {
             if (command instanceof CircleCommand){
                 s+="Circle\n";
                 s+=command.toString();
-                s+="\tcenter:" + ((CircleCommand) command).getCentre() +"\n";
+                Point center = ((CircleCommand) command).getCentre();
+                s+="\tcenter:(" + center.x + "," + center.y + ")\n";
                 s+="\tradius:" + ((CircleCommand) command).getRadius() +"\n";
                 s+="End Circle\n";
             }
             else if (command instanceof PolylineCommand){
                 s+="Polyline\n";
                 s+=command.toString();
-                s+="\tpoints";
+                s+="\tpoints\n";
                 for (Point point:((PolylineCommand) command).getPoints()){
-                    s+="\t\tpoint:" + point +"\n";
+                    s+="\t\tpoint:(" + point.x + "," + point.y +")\n";
                 }
                 s+="\tend points\n";
                 s+="End Polyline\n";
@@ -59,8 +60,10 @@ public class PaintModel extends Observable implements Observer {
             else if (command instanceof RectangleCommand){
                 s+="Rectangle\n";
                 s+=command.toString();
-                s+="\tp1" + ((RectangleCommand) command).getP1() + "\n";
-                s+="\tp2" + ((RectangleCommand) command).getP2() + "\n";
+                Point p1 = ((RectangleCommand) command).getP1();
+                Point p2 = ((RectangleCommand) command).getP2();
+                s+="\tp1(" + p1.x + "," + p1.y + ")\n";
+                s+="\tp2(" + p2.x + "," + p2.y + ")\n";
                 s+="End Rectangle\n";
             }
             else{
@@ -68,8 +71,8 @@ public class PaintModel extends Observable implements Observer {
                 s+=command.toString();
                 s+="\tpoints\n";
                 for (Point point:((SquiggleCommand)command).getPoints()){
-                    s+="\t\tpoint:" + point +"\n";}
-                s+="\tend points\n";
+                    s+="\t\tpoint:(" + point.x + "," + point.y +")\n";}
+                    s+="\tend points\n";
                 s+="End Squiggle\n";
             }
         }
