@@ -1,4 +1,5 @@
 package ca.utoronto.utm.paint.model;
+import ca.utoronto.utm.paint.model.Visitor.DrawingVisitor;
 import javafx.scene.canvas.GraphicsContext;
 import java.util.ArrayList;
 
@@ -12,16 +13,17 @@ public class SquiggleCommand extends PaintCommand {
 	}
 	public ArrayList<Point> getPoints(){ return this.points; }
 
-	@Override
-	public void execute(GraphicsContext g) {
-		ArrayList<Point> points = this.getPoints();
-		g.setStroke(this.getColor());
-		for(int i=0;i<points.size()-1;i++){
-			Point p1 = points.get(i);
-			Point p2 = points.get(i+1);
-
-            g.strokeLine(p1.x, p1.y, p2.x, p2.y);
-		}
-		
-	}
+    /**
+     * Since SquiggleCommand is an Element, it must take in the accept method
+     * so that the visitor DrawingVisitor may visit it.
+     * This method calls on drawingVisit.
+     * @param artist
+     * @author hakimpo8
+     */
+    @Override
+    public void accept(DrawingVisitor artist, GraphicsContext g) {
+        artist.drawingVisit(this, g);
+    }
 }
+
+

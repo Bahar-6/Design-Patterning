@@ -1,9 +1,12 @@
 package ca.utoronto.utm.paint.model;
 import java.util.Observable;
+
+import ca.utoronto.utm.paint.model.Visitor.DrawingVisitor;
+import ca.utoronto.utm.paint.model.Visitor.DrawnElement;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;
 
-public abstract class PaintCommand extends Observable {
+public abstract class PaintCommand extends Observable implements DrawnElement {
 	private Color color;
 	private boolean fill;
 	
@@ -38,6 +41,7 @@ public abstract class PaintCommand extends Observable {
 		s+="\tfilled:"+this.fill+"\n";
 		return s;
 	}
-	
-	public abstract void execute(GraphicsContext g);
+
+    @Override
+    public abstract void accept(DrawingVisitor artist, GraphicsContext g);
 }

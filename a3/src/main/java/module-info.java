@@ -16,4 +16,6 @@ module ca.utoronto.utm.paint {
     opens ca.utoronto.utm.paint.controller to javafx.fxml;
     exports ca.utoronto.utm.paint.persistence;
     opens ca.utoronto.utm.paint.persistence to javafx.fxml;
+    exports ca.utoronto.utm.paint.model.Visitor;
+    opens ca.utoronto.utm.paint.model.Visitor to javafx.fxml;
 }

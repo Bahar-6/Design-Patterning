@@ -1,4 +1,5 @@
 package ca.utoronto.utm.paint.model;
+import ca.utoronto.utm.paint.model.Visitor.DrawingVisitor;
 import javafx.scene.canvas.GraphicsContext;
 
 public class RectangleCommand extends PaintCommand {
@@ -40,17 +41,16 @@ public class RectangleCommand extends PaintCommand {
 		Point br = this.getBottomRight();
 		return(new Point(br.x-tl.x, br.y-tl.y));
 	}
-	
-	@Override
-	public void execute(GraphicsContext g) {
-		Point topLeft = this.getTopLeft();
-		Point dimensions = this.getDimensions();
-		if(this.isFill()){
-			g.setFill(this.getColor());
-			g.fillRect(topLeft.x, topLeft.y, dimensions.x, dimensions.y);
-		} else {
-			g.setStroke(this.getColor());
-			g.strokeRect(topLeft.x, topLeft.y, dimensions.x, dimensions.y);
-		}
-	}
+
+    /**
+     * Since RectangleCommand is an Element, it must take in the accept method
+     * so that the visitor DrawingVisitor may visit it.
+     * This method calls on drawingVisit.
+     * @param artist
+     * @author hakimpo8
+     */
+    @Override
+    public void accept(DrawingVisitor artist, GraphicsContext g) {
+        artist.drawingVisit(this, g);
+    }
 }
