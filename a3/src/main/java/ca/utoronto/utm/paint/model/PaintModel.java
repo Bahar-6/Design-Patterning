@@ -62,8 +62,8 @@ public class PaintModel extends Observable implements Observer {
                 s+=command.toString();
                 Point p1 = ((RectangleCommand) command).getP1();
                 Point p2 = ((RectangleCommand) command).getP2();
-                s+="\tp1(" + p1.x + "," + p1.y + ")\n";
-                s+="\tp2(" + p2.x + "," + p2.y + ")\n";
+                s+="\tp1:(" + p1.x + "," + p1.y + ")\n";
+                s+="\tp2:(" + p2.x + "," + p2.y + ")\n";
                 s+="End Rectangle\n";
             }
             else{
