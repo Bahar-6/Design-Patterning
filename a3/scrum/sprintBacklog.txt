@@ -2,5 +2,101 @@
 # to the appropriate Sprint below, after the 
 # Sprint Planning Meeting.
 
-# Sprint 1 November 19, 2019
+# Sprint 1 November 19, 2025
 # Sprint 1 Backlog UserStories go below
+--------------------------------------------------------------------------
+TYPE     : BUG 3.0 : UTORID : STATUS : Complete
+NAME     : Configure and use system
+OWNER    : hakimpo8
+PRIORITY : (1,2,3)
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  5 min
+ISSUE    :
+- demonstrates that they can run Paint on their dev platform
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY 3.1 : UTORID : STATUS : Complete
+NAME     : Polyline
+OWNER    : hakimpo8
+PRIORITY : 1
+ESTIMATE : 1 day    ACTUAL : 2 days
+AS A     : user
+ISSUE    : A button which allows me to draw a polyline. Once selected,
+a left click on the canvas places the first polyline point.
+Each subsequent left click on the canvas
+adds a line segment to the polyline. A final right click ends the polyline.
+The next left click starts another polyline.  As the mouse moves over
+the canvas, the current potential next line segment is on display.
+
+IMPL DTL : Implementation details for polyline
+See squiggle for example. There is no mouse drag for polyline.
+
+--------------------------------------------------------------------------
+# Sprint 2 November 30, 2025
+# Sprint 2 Backlog UserStories go below
+--------------------------------------------------------------------------
+TYPE     : BUG3.6 : UTORID :hakimpo8 STATUS : Complete
+NAME     : PolylineCommand Added
+OWNER    : hakimpo8
+PRIORITY : 1
+ESTIMATE : 1 hour    ACTUAL : 4 hour
+AS A     : Developer
+ISSUE    : Makes it much easier to complete US3.2, since
+it provides a way to differentiate between Polylines and squiggles.
+This is because PolylineManipulatorStrategy and SquiggleManipulatorStrategy
+both create instances of SquiggleCommand.
+
+
+IMPL DTL : Polyline creation was fully implemented without PolylineCommand
+before this bug.
+
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY 3.2 : UTORID :hakimpo8 STATUS : Complete
+NAME     : Save
+OWNER    : hakimpo8
+PRIORITY : 1
+ESTIMATE : 1 day    ACTUAL : 1 day
+AS A     : user
+ISSUE    : a user interface that allows me to specify where to save the
+Paint, then saves all Paint commands to a file.
+IMPL DTL : Implementation details for the save feature:
+
+This amounts to saving the command list to a file according
+to the Paint Save File Format.
+Do this using what you have learned in class about FileIO.
+You can find the format of the save file in the
+project under paintSaveFileFormat.txt.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY 3.3 : UTORID :hakimpo8 STATUS : Complete
+NAME     : Load
+OWNER    : hakimpo8
+PRIORITY : 2
+ESTIMATE : 1 day    ACTUAL : 1 day
+AS A     : user
+ISSUE    : the ability to open previously saved Paint programs. A file dialog
+should appear, allowing me to choose the file to load. If the file is not in
+the correct format, provide an appropriate error message as an Alert.
+IMPL DTL : Implementation details for the load feature:
+
+Read a file in Paint Save File Format, being careful to parse
+each line using an appropriate regular expression/expressions.
+You can find the format of the save file in the
+project under paintSaveFileFormat.txt.
+
+The result of the execution of the load method should modify
+the given PaintModel. Some ShapeCommands will require careful parsing.
+For example, you will have to walk
+through a squiggle to properly parse it using Patterns and groups.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG 3.7: UTORID :hakimpo8 STATUS : Complete
+NAME     : Saves Empty File
+OWNER    : hakimpo8
+PRIORITY : 3
+ESTIMATE : 1 hour    ACTUAL : 1 hour
+AS A     :
+ISSUE    :The saved files would save empty text files with nothing written in them.
+--------------------------------------------------------------------------
+# Sprint 3 December 2, 2025
+# Sprint 3 Backlog UserStories go below

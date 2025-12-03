@@ -63,11 +63,11 @@ You can find the format of the save file in the
 project under paintSaveFileFormat.txt.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY 3.3 : UTORID :hakimpo8 STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
+TYPE     : USER STORY 3.3 : UTORID :hakimpo8 STATUS : Complete
 NAME     : Load
 OWNER    : hakimpo8
 PRIORITY : 2
-ESTIMATE : 1 day    ACTUAL :
+ESTIMATE : 1 day    ACTUAL : 1 day
 AS A     : user
 ISSUE    : the ability to open previously saved Paint programs. A file dialog
 should appear, allowing me to choose the file to load. If the file is not in
@@ -94,11 +94,11 @@ AS A     :
 ISSUE    :The saved files would save empty text files with nothing written in them.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG 3.4: UTORID : STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
+TYPE     : BUG 3.4: UTORID :hakimpo8 STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
 NAME     : Visitor1: Improve architecture for drawing
-OWNER    :
+OWNER    :hakimpo8
 PRIORITY : 3
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  
+ESTIMATE : 4 hours    ACTUAL :
 AS A     : 
 ISSUE    :
 DEPENDSON: 
@@ -111,11 +111,11 @@ visit the PaintModel and render the screen using
 a graphics context. Some Model methods may be removed after this.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG 3.5: UTORID : STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
+TYPE     : BUG 3.5: UTORID :hakimpo8 STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
 NAME     : Visitor2: Improve architecture for save
 OWNER    :
 PRIORITY : 4
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :  
+ESTIMATE : 4 hours  ACTUAL :
 AS A     : 
 ISSUE    :
 DEPENDSON: USER STORY 3.2 and USER STORY 3.4

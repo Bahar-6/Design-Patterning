@@ -70,19 +70,19 @@ Nov 29, 2024
 	with the text file format provided so it had to be remade.
 
 Nov 30, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Completed US3.2.
+	Today     :Found more bugs in US3.2.
+	Obstacles :Wasted time working on these small errors when I could've been doing US3.3.
 
 Dec 1, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Found more bugs in US3.2.
+	Today     :Completed US3.3.
+	Obstacles :Very timeconsuming.
 	
 Dec 2, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
+	Yesterday :Completed US3.3.
+	Today     :Completed the rest of the assignment.
+	Obstacles :Did not have a lot of time.
 
 Dec 3, 2024
 	Yesterday :
