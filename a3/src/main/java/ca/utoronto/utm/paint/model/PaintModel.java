@@ -49,8 +49,9 @@ public class PaintModel extends Observable implements Observer {
      * */
     public String visitAllWrite(){
         String s = "";
+        String a = "";
         for(PaintCommand command: this.commands){
-            s+=command.accept(this.writer, s);
+            s+=command.accept(this.writer, a);
         }
         return s;
     }

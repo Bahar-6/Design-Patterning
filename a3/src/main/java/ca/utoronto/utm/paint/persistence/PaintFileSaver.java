@@ -19,12 +19,10 @@ public class PaintFileSaver {
              s += "End Paint Save File";
             FileWriter stradd = new FileWriter(file);
             stradd.write(s);
-            System.out.println(s);
             stradd.close();
         } catch (IOException e) {
             retVal = false;
             e.printStackTrace();
-            System.out.println("ERROR");
         }
         return retVal;
     }
