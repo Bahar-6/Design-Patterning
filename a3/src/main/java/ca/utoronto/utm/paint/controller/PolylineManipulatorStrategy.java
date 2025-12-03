@@ -5,11 +5,23 @@ import ca.utoronto.utm.paint.model.PolylineCommand;
 import javafx.scene.input.MouseButton;
 import javafx.scene.input.MouseEvent;
 
+/**
+ * The purpose of this class is to create PolylineCommand instances so that PaintModel
+ * instances can create polylines.
+ * @author hakimpo8
+ */
 public class PolylineManipulatorStrategy extends ShapeManipulatorStrategy{
 
     private PolylineCommand polylineCommand;
     private PolylineCommand track;
 
+    /**
+     * Holds a paintModel to add its created PolylineCommands to so that they are drawn.
+     * The purpose of this class is to create PolylineCommand instances so that PaintModel
+     * instances can create polylines.
+     * @param paintModel
+     * @author hakimpo8
+     */
     PolylineManipulatorStrategy(PaintModel paintModel) {super(paintModel);
 
     this.polylineCommand = new PolylineCommand();

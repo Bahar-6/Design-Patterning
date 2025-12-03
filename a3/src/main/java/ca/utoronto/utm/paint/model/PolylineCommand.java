@@ -4,9 +4,19 @@ import javafx.scene.canvas.GraphicsContext;
 
 import java.util.ArrayList;
 
+/**
+ * The purpose of this class is to create commands so that polylines are
+ * created in the paint program.
+ * @author hakimpo8
+ */
 public class PolylineCommand extends PaintCommand{
     private final ArrayList<Point> points=new ArrayList<Point>();
 
+    /**
+     * The purpose of this method is to clear out all points that the commands
+     * points parameter holds.
+     * @author hakimpo8
+     */
     public void clear(){
         this.points.clear();
         this.setChanged();

@@ -1,101 +1,88 @@
 # Fill in, commit and push each day.
-# Group Member: FILL THIS IN
+# Group Member: Bahar Hakimpour hakimpo8
 
-Nov 17, 2024
+Nov 17, 2025
 	Yesterday :There was no previous day reported.
 	Today     :Did not work on assignment.
 	Obstacles :Nothing to report.
 
-Nov 18, 2024
+Nov 18, 2025
 	Yesterday :Did not work on assignment.
 	Today     :Review the code.
 	Obstacles :Difficulty understanding it.
 
-Nov 19, 2024
+Nov 19, 2025
 	Yesterday :Review the code.
 	Today     :Began the lab regarding assignment 3.
 	Obstacles :Needed to relearn design patterns.
 
-Nov 20, 2024
+Nov 20, 2025
 	Yesterday :Began the lab regarding assignment 3.
 	Today     :Completed the first part of the lab, factory design pattern.
 	Obstacles :Could not tell which was the client.
 
-Nov 21, 2024
+Nov 21, 2025
 	Yesterday :Completed the first part of the lab, factory design pattern.
 	Today     :Worked on the second part of the lab, strategy design pattern.
 	Obstacles :Had plenty of difficulty trying to understand the implementation.
 
-Nov 22, 2024
+Nov 22, 2025
 	Yesterday :Worked on the second part of the lab, strategy design pattern.
 	Today     :Completed the observer, observable design pattern part of lab.
 	Obstacles :Was extremely confused since none fit the extends and implements
                	concretely.
 	
-Nov 23, 2024
+Nov 23, 2025
 	Yesterday :Completed the observer, observable design pattern part of lab.
 	Today     :Completed the command design pattern part of the lab.
 	Obstacles :Had trouble understanding invoker and receiver.
 
-Nov 24, 2024
+Nov 24, 2025
 	Yesterday :Completed the command design pattern part of the lab.
 	Today     :Had issues with cloning repository on personal desktop, resolved issue.
 	Obstacles :Everything in java came as a java CUP.
 
-Nov 25, 2024
+Nov 25, 2025
 	Yesterday :Had issues with cloning repository on personal desktop, resolved issue.
 	Today     :Reviewed more of the assignment code.
 	Obstacles :Kind of overwhelming.
 
-Nov 26, 2024
+Nov 26, 2025
 	Yesterday :Reviewed more of the assignment code.
 	Today     :Began looking at the code again.
 	Obstacles :Forgot a lot of what I reviewed.
 	
-Nov 27, 2024
+Nov 27, 2025
 	Yesterday :Began looking at the code again.
 	Today     :Started polyline.
 	Obstacles :Had trouble making it paint.
 	
-Nov 28, 2024
+Nov 28, 2025
 	Yesterday :Started polyline.
 	Today     :Completed polyline.
 	Obstacles :When creating polyline, I found it hard to delete
 	previous lines tracking the mouse.
 	
-Nov 29, 2024
+Nov 29, 2025
 	Yesterday :Completed polyline.
 	Today     :Completed US3.2.
 	Obstacles :Realized polyline was not suite for saving
 	with the text file format provided so it had to be remade.
 
-Nov 30, 2024
+Nov 30, 2025
 	Yesterday :Completed US3.2.
 	Today     :Found more bugs in US3.2.
 	Obstacles :Wasted time working on these small errors when I could've been doing US3.3.
 
-Dec 1, 2024
+Dec 1, 2025
 	Yesterday :Found more bugs in US3.2.
 	Today     :Completed US3.3.
 	Obstacles :Very timeconsuming.
 	
-Dec 2, 2024
+Dec 2, 2025
 	Yesterday :Completed US3.3.
 	Today     :Completed the rest of the assignment.
 	Obstacles :Did not have a lot of time.
 
-Dec 3, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
 
-Dec 4, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
-	
-Dec 5, 2024
-	Yesterday :
-	Today     :
-	Obstacles :
 

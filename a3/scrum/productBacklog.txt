@@ -94,11 +94,11 @@ AS A     :
 ISSUE    :The saved files would save empty text files with nothing written in them.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG 3.4: UTORID :hakimpo8 STATUS : NotStarted (NotStarted,InProgress, Incomplete,Complete)
+TYPE     : BUG 3.4: UTORID :hakimpo8 STATUS : Complete
 NAME     : Visitor1: Improve architecture for drawing
 OWNER    :hakimpo8
 PRIORITY : 3
-ESTIMATE : 4 hours    ACTUAL :
+ESTIMATE : 4 hours    ACTUAL : 4 hours
 AS A     : 
 ISSUE    :
 DEPENDSON: 
