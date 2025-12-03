@@ -2,7 +2,7 @@ package ca.utoronto.utm.paint.model;
 
 import ca.utoronto.utm.paint.model.Visitor.DrawingVisitor;
 import javafx.scene.canvas.GraphicsContext;
-
+import ca.utoronto.utm.paint.model.Visitor.StringingVisitor;
 import java.util.ArrayList;
 
 /**
@@ -42,4 +42,15 @@ public class PolylineCommand extends PaintCommand{
         artist.drawingVisit(this, g);
     }
 
+    /**
+     * Since PolylineCommand is an Element, it must take in the accept method
+     * so that the visitor stringVisitor may visit it.
+     * This method calls on stringVisit.
+     * @param writer
+     * @author hakimpo8
+     */
+    @Override
+    public String accept(StringingVisitor writer, String s) {
+        return writer.stringVisit(this, s);
+    }
 }

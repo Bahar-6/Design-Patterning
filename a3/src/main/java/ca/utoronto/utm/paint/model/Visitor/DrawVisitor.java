@@ -11,7 +11,7 @@ import java.util.ArrayList;
  * @author hakimpo8
  */
 public interface DrawVisitor {
-    public void drawingVisit(CircleCommand circle, GraphicsContext g);
+    public void drawingVisit(CircleCommand shape, GraphicsContext g);
     public void drawingVisit(PolylineCommand shape, GraphicsContext g);
     public void drawingVisit(RectangleCommand shape, GraphicsContext g);
     public void drawingVisit(SquiggleCommand shape, GraphicsContext g);

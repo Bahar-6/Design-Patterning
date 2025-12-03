@@ -14,9 +14,10 @@ public class PaintFileSaver {
     public static boolean save(PaintModel model, File file) {
         boolean retVal = true;
         try {
-            String s = model.getPaintFileString();
+            String s = "Paint Save File Version 1.0\n";
+             s += model.visitAllWrite();
+             s += "End Paint Save File";
             FileWriter stradd = new FileWriter(file);
-
             stradd.write(s);
             System.out.println(s);
             stradd.close();

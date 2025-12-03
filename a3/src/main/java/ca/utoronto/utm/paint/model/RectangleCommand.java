@@ -1,6 +1,7 @@
 package ca.utoronto.utm.paint.model;
 import ca.utoronto.utm.paint.model.Visitor.DrawingVisitor;
 import javafx.scene.canvas.GraphicsContext;
+import ca.utoronto.utm.paint.model.Visitor.StringingVisitor;
 
 public class RectangleCommand extends PaintCommand {
 	private Point p1,p2;
@@ -52,5 +53,17 @@ public class RectangleCommand extends PaintCommand {
     @Override
     public void accept(DrawingVisitor artist, GraphicsContext g) {
         artist.drawingVisit(this, g);
+    }
+
+    /**
+     * Since RectangleCommand is an Element, it must take in the accept method
+     * so that the visitor stringVisitor may visit it.
+     * This method calls on stringVisit.
+     * @param writer
+     * @author hakimpo8
+     */
+    @Override
+    public String accept(StringingVisitor writer, String s) {
+        return writer.stringVisit(this, s);
     }
 }
