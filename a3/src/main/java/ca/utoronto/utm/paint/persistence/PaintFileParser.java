@@ -54,7 +54,7 @@ public class PaintFileParser {
     private Pattern pPointsWordEnd=Pattern.compile("^endpoints$");
     private Pattern pPoints=Pattern.compile("^point:\\(\\d{1,3},\\d{1,3}\\)$");
 
-    private Pattern pTrueEnd=Pattern.compile("^$");
+    private Pattern pTrueEnd=Pattern.compile("");
 
     private Pattern pP1Rect=Pattern.compile("^p1:\\(\\d{1,3},\\d{1,3}\\)$");
     private Pattern pP2Rect=Pattern.compile("^p2:\\(\\d{1,3},\\d{1,3}\\)$");
@@ -181,9 +181,17 @@ public class PaintFileParser {
                             state=22;
                             break;
                         }
+
+                        m=pTrueEnd.matcher(l);
+                        if(m.matches()){
+                            state=1;
+                            break;
+
+                        }
                         error("Expected Start of Shape or End Paint Save File");
                         return false;
-				
+
+
 					case 2:
                     m= pColor.matcher(l);
 
